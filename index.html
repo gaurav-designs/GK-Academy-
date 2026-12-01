@@ -428,6 +428,33 @@ function toggleFavorite(btn,event){event.stopPropagation();btn.classList.toggle(
   font-size: 13px;
   cursor: pointer;
 }
+ .tg-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tg-buttons .tg-join {
+    display: block;
+    margin: 0;
+}
+ /* Instagram Button */
+.tg-buttons .tg-join:last-child {
+    background: linear-gradient(
+        90deg,
+        #f58529,
+        #dd2a7b,
+        #8134af
+    );
+    color: white;
+}
+
+/* Telegram Button */
+.tg-buttons .tg-join:first-child {
+    background: #229ED9;
+    color: white;
+}
+ 
 </style>
 
 <div id="tgPopup">
@@ -444,25 +471,28 @@ function toggleFavorite(btn,event){event.stopPropagation();btn.classList.toggle(
       important updates, notes and exam preparation.
     </p>
 
+    <div class="tg-buttons">
+
     <a class="tg-join"
        href="https://t.me/studykrobindass"
        target="_blank"
        rel="noopener">
        ✈ Join Telegram Channel
     </a>
-    <p>
-     
-<a class="tg-join"
+
+    <a class="tg-join"
        href="https://www.instagram.com/stranger__gaurav"
        target="_blank"
        rel="noopener">
-       Follow on Instagram 
-</a>
-    <p>
-    <button class="tg-later" onclick="closeTgPopup()">
-      Maybe Later
-    </button>
+       Follow on Instagram
+    </a>
 
+</div>
+
+<button class="tg-later" onclick="closeTgPopup()">
+    Maybe Later
+</button>
+   
   </div>
 </div>
 
