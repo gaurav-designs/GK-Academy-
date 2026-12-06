@@ -202,7 +202,7 @@ window.addEventListener("popstate",()=>{if(location.hash==="#physics-wallah"){do
 function openSite(url){window.open(url,"_blank")}
 function openServerPopup(event){if(event)event.stopPropagation();document.getElementById("serverPopup").classList.add("show");}
 function closeServerPopup(){document.getElementById("serverPopup").classList.remove("show");}
-function openProjectServer(server){const links={1:"https://stream.aryavidya.cc/#/batch/6b0164724ccb8d05f6644d1d?tab=subjects",2:"https://s2-cdn.studyratna.cc/#batch/6b0164724ccb8d05f6644d1d?type=new",3:"https://pw.delta-verse.xyz/study"};const url=links[server];if(url){const newWindow=window.open(url,"_blank","noopener");if(!newWindow)window.location.href=url;closeServerPopup();}}
+function openProjectServer(server){const links={1:"https://stream.aryavidya.cc/#/batch/6b0164724ccb8d05f6644d1d?tab=subjects",2:"https://nexuslearnings.ai.studio/pw/study",3:"https://pw.delta-verse.xyz/study"};const url=links[server];if(url){const newWindow=window.open(url,"_blank","noopener");if(!newWindow)window.location.href=url;closeServerPopup();}}
 function toggleFavorite(btn,event){event.stopPropagation();btn.classList.toggle("active");btn.textContent=btn.classList.contains("active")?"♥":"♡"}
 </script>
 <style>
